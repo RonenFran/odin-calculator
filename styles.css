@@ -30,7 +30,7 @@ body {
     box-sizing: border-box;
     background-color: lightblue;
     text-align: right;
-    font-size: 60px;
+    font-size: 45px;
     font-weight: 800;
     flex: 1 1 35vw;
     padding: 30px;
@@ -58,4 +58,8 @@ body {
 
 #buttons>button.action {
     background-color: #ffb172;
+}
+
+#buttons>#equals {
+    flex: 2 0 60%;
 }
